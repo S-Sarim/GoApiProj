@@ -1,0 +1,9 @@
+# Go binary
+/bin/
+/vendor/
+
+# IDE files
+.vscode/
+
+# Dependency directories (if you use Go modules)
+/go.sum
