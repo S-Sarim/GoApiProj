@@ -1,8 +1,16 @@
 package main
 
-import "fmt"
+import (
+	"github.com/S-Sarim/GoApiProj/db"
+	"github.com/S-Sarim/GoApiProj/routes"
+	"github.com/gin-gonic/gin"
+)
 
 func main() {
-	// This is a placeholder for the main function.
-	fmt.Println("Hello, World!")
+	db.InitDB()
+	server := gin.Default()
+
+	routes.RegisterRoutes(server)
+
+	server.Run(":8080")
 }

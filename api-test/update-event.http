@@ -1,0 +1,9 @@
+PUT http://localhost:8080/events/1
+Content-Type: application/json
+
+{
+    "name": "Team Meeting Updated",
+    "dateTime": "2024-10-15T11:00:00Z",
+    "location": "Conference Room C",
+    "description": "Updated yearly team sync-up meeting to discuss project updates and plans."
+}

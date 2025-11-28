@@ -1,0 +1,3 @@
+DELETE http://localhost:8080/events/3
+Accept: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXIzQGV4YW1wbGUuY29tIiwiZXhwIjoxNzY0MzE5NzkzLCJ1c2VySWQiOjN9.XKeslv_7Qw0ZjOfl2CUb5T7G7Zq1ch8XQ7Z81TtHdXs

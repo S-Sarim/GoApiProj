@@ -1,0 +1,10 @@
+POST http://localhost:8080/events
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InVzZXIzM0BleGFtcGxlLmNvbSIsImV4cCI6MTc2NDMyMDc1NCwidXNlcklkIjozfQ.YcvJNj66Y80Kn8q34Ll0LB2__h4jZRHLy-zEOLkuVLI
+
+{
+  "name": "Team Meeting for user 33",
+  "dateTime": "2024-10-15T10:00:00Z",
+  "location": "Conference Room D22",
+  "description": "Yearly team sync-up meeting to discuss project updates and plans boring stuff."
+}
